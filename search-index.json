@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Common Computer Problems and How to Fix Them",
+    "excerpt": "Learn about the most common computer issues and their solutions, from slow performance to blue screens.",
+    "slug": "common-computer-problems",
+    "category": "Troubleshooting",
+    "tags": ["troubleshooting", "maintenance", "performance"]
+  },
+  {
+    "title": "How to Keep Your Laptop Running Like New",
+    "excerpt": "Essential maintenance tips to extend your laptop's life and maintain optimal performance.",
+    "slug": "laptop-maintenance-tips",
+    "category": "Maintenance",
+    "tags": ["maintenance", "laptop", "performance"]
+  },
+  {
+    "title": "The Ultimate Guide to Data Recovery",
+    "excerpt": "Learn everything you need to know about data recovery, from common causes of data loss to professional recovery methods.",
+    "slug": "data-recovery-guide",
+    "category": "Data Protection",
+    "tags": ["data recovery", "backup", "storage"]
+  },
+  {
+    "title": "Essential Guide to Virus Protection",
+    "excerpt": "Protect your computer from viruses and malware with our comprehensive guide to digital security.",
+    "slug": "virus-protection-essentials",
+    "category": "Security",
+    "tags": ["security", "virus", "protection"]
+  }
+]
